@@ -1,0 +1,13 @@
+<h1>Productos</h1>
+<ul>
+  {% for p in productos %}
+    <li><a href="{% url 'producto' p.id %}">{{ p.nombre }}</a> - S/. {{ p.precio }}</li>
+  {% endfor %}
+</ul>
+
+<h2>Categorías</h2>
+<ul>
+  {% for c in categorias %}
+    <li><a href="{% url 'productos_por_categoria' c.id %}">{{ c.nombre }}</a></li>
+  {% endfor %}
+</ul>
